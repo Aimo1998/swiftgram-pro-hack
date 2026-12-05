@@ -1,6 +1,6 @@
 Package: com.example.swiftgramprohack
 Name: Swiftgram Pro Hack (diagnostic)
-Version: 0.2.0
+Version: 0.2.1
 Architecture: iphoneos-arm64
 Description: 诊断 Swiftgram Pro 状态（hook SGIAPManager 的 StoreKit 回调，dump finishedSuccessfulTransactions 等 ivar）。
 Maintainer: SwiftgramProHack
